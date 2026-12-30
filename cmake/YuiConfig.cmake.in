@@ -1,0 +1,10 @@
+@PACKAGE_INIT@
+include("${CMAKE_CURRENT_LIST_DIR}/YuiTargets.cmake")
+foreach(part IN LISTS Yui_FIND_COMPONENTS)
+  if(TARGET Yui::${part})
+    set(Yui_${part}_FOUND TRUE)
+  else()
+    set(Yui_${part}_FOUND FALSE)
+  endif()
+endforeach()
+check_required_components(Yui)

@@ -1,0 +1,14 @@
+/build*/
+/out/
+/dist/
+/.vs/
+/.cache/
+*.user
+*.obj
+*.pdb
+*.log
+*.key
+*.pem
+.env
+compile_commands.json
+CMakeUserPresets.json
